@@ -120,5 +120,4 @@ The 306 offline tests do not call Gemini and need no API key. The scripts in
 
 The photos are representative of each model and can differ from the exact
 year, trim or color. The source page of every photo is saved in
-`backend/data/images/model_image_catalog.csv`. Check each source's reuse terms
-before publishing the app commercially.
+`backend/data/images/model_image_catalog.csv`. 
